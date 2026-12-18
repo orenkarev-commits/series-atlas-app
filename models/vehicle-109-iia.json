@@ -1,0 +1,2357 @@
+{
+  "modelId": "LM-VEHICLE-109-IIA",
+  "geometryAccuracy": "G1_visual_approximation",
+  "evidence": {
+    "sourceId": "SRC-0010",
+    "figure": "Owner's manual pp.122–123 general data",
+    "items": "envelope only"
+  },
+  "parts": [
+    {
+      "partId": "chassis-frame",
+      "assemblyId": "SYS-CHASSIS",
+      "name": "Chassis frame, 109",
+      "lift": [
+        0,
+        0,
+        -520
+      ],
+      "config": null,
+      "componentIds": [
+        "LR-S2A-4187-278664"
+      ]
+    },
+    {
+      "partId": "spring-front-left",
+      "assemblyId": "SYS-CHASSIS",
+      "name": "Front road spring, left (driver's side)",
+      "lift": [
+        0,
+        0,
+        -700
+      ],
+      "config": null,
+      "componentIds": [
+        "LR-S2A-4187-276034",
+        "LR-S2A-4187-265459",
+        "LR-S2A-4187-265460"
+      ]
+    },
+    {
+      "partId": "spring-rear-left",
+      "assemblyId": "SYS-CHASSIS",
+      "name": "Rear road spring, left (not yet transcribed)",
+      "lift": [
+        0,
+        0,
+        -700
+      ],
+      "config": null,
+      "componentIds": []
+    },
+    {
+      "partId": "spring-front-right",
+      "assemblyId": "SYS-CHASSIS",
+      "name": "Front road spring, right (passenger's side)",
+      "lift": [
+        0,
+        0,
+        -700
+      ],
+      "config": null,
+      "componentIds": [
+        "LR-S2A-4187-265627",
+        "LR-S2A-4187-265459",
+        "LR-S2A-4187-265460"
+      ]
+    },
+    {
+      "partId": "spring-rear-right",
+      "assemblyId": "SYS-CHASSIS",
+      "name": "Rear road spring, right (not yet transcribed)",
+      "lift": [
+        0,
+        0,
+        -700
+      ],
+      "config": null,
+      "componentIds": []
+    },
+    {
+      "partId": "bumper-front",
+      "assemblyId": "SYS-CHASSIS",
+      "name": "Front bumper",
+      "lift": [
+        500,
+        0,
+        -200
+      ],
+      "config": null,
+      "componentIds": [
+        "LR-S2A-4187-273585"
+      ]
+    },
+    {
+      "partId": "AX-FRONT",
+      "assemblyId": "SYS-AXLES",
+      "name": "Front axle assembly (4.7 ratio, 109 standard, LHD)",
+      "lift": [
+        0,
+        0,
+        -950
+      ],
+      "config": null,
+      "componentIds": [
+        "LR-S2A-4187-FRONT-AXLE-TBD",
+        "LR-S2A-4187-269829"
+      ]
+    },
+    {
+      "partId": "AX-REAR",
+      "assemblyId": "SYS-AXLES",
+      "name": "Rear axle assembly (4.7 ratio, 109 Series IIA)",
+      "lift": [
+        0,
+        0,
+        -950
+      ],
+      "config": null,
+      "componentIds": [
+        "LR-S2A-4187-531894",
+        "LR-S2A-4187-508591",
+        "LR-S2A-4187-507682",
+        "LR-S2A-4187-507681",
+        "LR-S2A-4187-217423"
+      ]
+    },
+    {
+      "partId": "propshaft-front",
+      "assemblyId": "SYS-AXLES",
+      "name": "Front propeller shaft",
+      "lift": [
+        0,
+        0,
+        -950
+      ],
+      "config": null,
+      "componentIds": [
+        "LR-S2A-4187-515734"
+      ]
+    },
+    {
+      "partId": "propshaft-rear",
+      "assemblyId": "SYS-AXLES",
+      "name": "Rear propeller shaft",
+      "lift": [
+        0,
+        0,
+        -950
+      ],
+      "config": null,
+      "componentIds": []
+    },
+    {
+      "partId": "wheel-front-L",
+      "assemblyId": "SYS-WHEELS",
+      "name": "Road wheel and tyre 7.50-16, front left",
+      "lift": [
+        0,
+        700,
+        -300
+      ],
+      "config": null,
+      "componentIds": []
+    },
+    {
+      "partId": "wheel-front-R",
+      "assemblyId": "SYS-WHEELS",
+      "name": "Road wheel and tyre 7.50-16, front right",
+      "lift": [
+        0,
+        -700,
+        -300
+      ],
+      "config": null,
+      "componentIds": []
+    },
+    {
+      "partId": "wheel-rear-L",
+      "assemblyId": "SYS-WHEELS",
+      "name": "Road wheel and tyre 7.50-16, rear left",
+      "lift": [
+        0,
+        700,
+        -300
+      ],
+      "config": null,
+      "componentIds": []
+    },
+    {
+      "partId": "wheel-rear-R",
+      "assemblyId": "SYS-WHEELS",
+      "name": "Road wheel and tyre 7.50-16, rear right",
+      "lift": [
+        0,
+        -700,
+        -300
+      ],
+      "config": null,
+      "componentIds": []
+    },
+    {
+      "partId": "engine-block",
+      "assemblyId": "S2A-ENGINE-225D",
+      "name": "2¼ litre diesel engine: block, head, sump (E envelope)",
+      "lift": [
+        0,
+        0,
+        950
+      ],
+      "config": null,
+      "componentIds": []
+    },
+    {
+      "partId": "rocker-cover-in-car",
+      "assemblyId": "S2A-ROCKER-COVER-225D",
+      "name": "Rocker cover group (catalogue 4187 items 27–32, 37–40)",
+      "lift": [
+        0,
+        0,
+        1350
+      ],
+      "config": null,
+      "componentIds": []
+    },
+    {
+      "partId": "radiator",
+      "assemblyId": "SYS-COOLING",
+      "name": "Radiator and fittings",
+      "lift": [
+        500,
+        0,
+        700
+      ],
+      "config": null,
+      "componentIds": []
+    },
+    {
+      "partId": "gearbox",
+      "assemblyId": "SYS-GEARBOX",
+      "name": "Main gearbox (109 diesel)",
+      "lift": [
+        0,
+        0,
+        700
+      ],
+      "config": null,
+      "componentIds": [
+        "LR-S2A-4187-275772",
+        "LR-S2A-4187-269960"
+      ]
+    },
+    {
+      "partId": "transferbox",
+      "assemblyId": "SYS-GEARBOX",
+      "name": "Transfer box",
+      "lift": [
+        0,
+        0,
+        600
+      ],
+      "config": null,
+      "componentIds": [
+        "LR-S2A-4187-507315",
+        "LR-S2A-4187-522318"
+      ]
+    },
+    {
+      "partId": "exhaust",
+      "assemblyId": "SYS-EXHAUST",
+      "name": "Exhaust system",
+      "lift": [
+        0,
+        -500,
+        -400
+      ],
+      "config": null,
+      "componentIds": []
+    },
+    {
+      "partId": "front-panel",
+      "assemblyId": "SYS-BODY-FRONT",
+      "name": "Grille panel with mesh grille (as fitted)",
+      "lift": [
+        700,
+        0,
+        300
+      ],
+      "config": null,
+      "componentIds": []
+    },
+    {
+      "partId": "badge",
+      "assemblyId": "SYS-BODY-FRONT",
+      "name": "LAND ROVER oval badge (brass)",
+      "lift": [
+        760,
+        0,
+        360
+      ],
+      "config": null,
+      "componentIds": []
+    },
+    {
+      "partId": "wing-top-left",
+      "assemblyId": "SYS-BODY-FRONT",
+      "name": "Front wing top, left (109)",
+      "lift": [
+        200,
+        450,
+        650
+      ],
+      "config": null,
+      "componentIds": [
+        "LR-S2A-4187-330531"
+      ]
+    },
+    {
+      "partId": "wing-outer-left",
+      "assemblyId": "SYS-BODY-FRONT",
+      "name": "Outer panel for front wing, left",
+      "lift": [
+        200,
+        800,
+        250
+      ],
+      "config": null,
+      "componentIds": [
+        "LR-S2A-4187-330427"
+      ]
+    },
+    {
+      "partId": "wing-front-left",
+      "assemblyId": "SYS-BODY-FRONT",
+      "name": "Front panel and number plate for front wing, left",
+      "lift": [
+        700,
+        450,
+        150
+      ],
+      "config": null,
+      "componentIds": [
+        "LR-S2A-4187-330437"
+      ]
+    },
+    {
+      "partId": "headlamp-left",
+      "assemblyId": "SYS-LAMPS",
+      "name": "Headlamp (round LED unit, chrome bezel), left",
+      "lift": [
+        900,
+        100,
+        300
+      ],
+      "config": null,
+      "componentIds": [
+        "LR-S2A-4187-272577"
+      ]
+    },
+    {
+      "partId": "indicator-left",
+      "assemblyId": "SYS-LAMPS",
+      "name": "Flashing indicator (amber), front left",
+      "lift": [
+        900,
+        320,
+        300
+      ],
+      "config": null,
+      "componentIds": []
+    },
+    {
+      "partId": "sidelamp-left",
+      "assemblyId": "SYS-LAMPS",
+      "name": "Side lamp (clear), front left",
+      "lift": [
+        900,
+        260,
+        300
+      ],
+      "config": null,
+      "componentIds": [
+        "LR-S2A-4187-505144"
+      ]
+    },
+    {
+      "partId": "mirror-left",
+      "assemblyId": "SYS-BODY-FRONT",
+      "name": "Exterior mirror, left",
+      "lift": [
+        0,
+        900,
+        700
+      ],
+      "config": null,
+      "componentIds": [
+        "LR-S2A-4187-272244"
+      ]
+    },
+    {
+      "partId": "door-left",
+      "assemblyId": "SYS-BODY-DOORS",
+      "name": "Front door (two-piece, lower), left",
+      "lift": [
+        0,
+        750,
+        200
+      ],
+      "config": null,
+      "componentIds": [
+        "LR-S2A-4187-330077"
+      ]
+    },
+    {
+      "partId": "rearlamp-left",
+      "assemblyId": "SYS-LAMPS",
+      "name": "Stop tail lamp (red), rear left",
+      "lift": [
+        -900,
+        250,
+        0
+      ],
+      "config": null,
+      "componentIds": [
+        "LR-S2A-4187-276317"
+      ]
+    },
+    {
+      "partId": "rearindicator-left",
+      "assemblyId": "SYS-LAMPS",
+      "name": "Flashing indicator (amber), rear left",
+      "lift": [
+        -900,
+        250,
+        120
+      ],
+      "config": null,
+      "componentIds": []
+    },
+    {
+      "partId": "wing-top-right",
+      "assemblyId": "SYS-BODY-FRONT",
+      "name": "Front wing top, right (109)",
+      "lift": [
+        200,
+        -450,
+        650
+      ],
+      "config": null,
+      "componentIds": [
+        "LR-S2A-4187-330530"
+      ]
+    },
+    {
+      "partId": "wing-outer-right",
+      "assemblyId": "SYS-BODY-FRONT",
+      "name": "Outer panel for front wing, right",
+      "lift": [
+        200,
+        -800,
+        250
+      ],
+      "config": null,
+      "componentIds": [
+        "LR-S2A-4187-330426"
+      ]
+    },
+    {
+      "partId": "wing-front-right",
+      "assemblyId": "SYS-BODY-FRONT",
+      "name": "Front panel and number plate for front wing, right",
+      "lift": [
+        700,
+        -450,
+        150
+      ],
+      "config": null,
+      "componentIds": [
+        "LR-S2A-4187-330436"
+      ]
+    },
+    {
+      "partId": "headlamp-right",
+      "assemblyId": "SYS-LAMPS",
+      "name": "Headlamp (round LED unit, chrome bezel), right",
+      "lift": [
+        900,
+        -100,
+        300
+      ],
+      "config": null,
+      "componentIds": [
+        "LR-S2A-4187-272577"
+      ]
+    },
+    {
+      "partId": "indicator-right",
+      "assemblyId": "SYS-LAMPS",
+      "name": "Flashing indicator (amber), front right",
+      "lift": [
+        900,
+        -320,
+        300
+      ],
+      "config": null,
+      "componentIds": []
+    },
+    {
+      "partId": "sidelamp-right",
+      "assemblyId": "SYS-LAMPS",
+      "name": "Side lamp (clear), front right",
+      "lift": [
+        900,
+        -260,
+        300
+      ],
+      "config": null,
+      "componentIds": [
+        "LR-S2A-4187-505144"
+      ]
+    },
+    {
+      "partId": "mirror-right",
+      "assemblyId": "SYS-BODY-FRONT",
+      "name": "Exterior mirror, right",
+      "lift": [
+        0,
+        -900,
+        700
+      ],
+      "config": null,
+      "componentIds": [
+        "LR-S2A-4187-272244"
+      ]
+    },
+    {
+      "partId": "door-right",
+      "assemblyId": "SYS-BODY-DOORS",
+      "name": "Front door (two-piece, lower), right",
+      "lift": [
+        0,
+        -750,
+        200
+      ],
+      "config": null,
+      "componentIds": [
+        "LR-S2A-4187-330076"
+      ]
+    },
+    {
+      "partId": "rearlamp-right",
+      "assemblyId": "SYS-LAMPS",
+      "name": "Stop tail lamp (red), rear right",
+      "lift": [
+        -900,
+        -250,
+        0
+      ],
+      "config": null,
+      "componentIds": [
+        "LR-S2A-4187-276317"
+      ]
+    },
+    {
+      "partId": "rearindicator-right",
+      "assemblyId": "SYS-LAMPS",
+      "name": "Flashing indicator (amber), rear right",
+      "lift": [
+        -900,
+        -250,
+        120
+      ],
+      "config": null,
+      "componentIds": []
+    },
+    {
+      "partId": "bonnet",
+      "assemblyId": "SYS-BODY-FRONT",
+      "name": "Bonnet",
+      "lift": [
+        0,
+        0,
+        1700
+      ],
+      "config": null,
+      "componentIds": [
+        "LR-S2A-4187-BONNET-TBD"
+      ]
+    },
+    {
+      "partId": "bulkhead",
+      "assemblyId": "SYS-BODY-FRONT",
+      "name": "Bulkhead and dash panel",
+      "lift": [
+        0,
+        0,
+        300
+      ],
+      "config": null,
+      "componentIds": []
+    },
+    {
+      "partId": "windscreen",
+      "assemblyId": "SYS-WINDSCREEN",
+      "name": "Windscreen frame",
+      "lift": [
+        -200,
+        0,
+        1100
+      ],
+      "config": null,
+      "componentIds": [
+        "LR-S2A-4187-330665"
+      ]
+    },
+    {
+      "partId": "vent-flap-L",
+      "assemblyId": "SYS-WINDSCREEN",
+      "name": "Ventilator flap below the windscreen, left",
+      "lift": [
+        300,
+        200,
+        800
+      ],
+      "config": null,
+      "componentIds": []
+    },
+    {
+      "partId": "vent-flap-R",
+      "assemblyId": "SYS-WINDSCREEN",
+      "name": "Ventilator flap below the windscreen, right",
+      "lift": [
+        300,
+        -200,
+        800
+      ],
+      "config": null,
+      "componentIds": []
+    },
+    {
+      "partId": "dashboard",
+      "assemblyId": "SYS-DASH",
+      "name": "Dash rail and parcel shelf",
+      "lift": [
+        -600,
+        0,
+        900
+      ],
+      "config": null,
+      "componentIds": []
+    },
+    {
+      "partId": "instrument-panel",
+      "assemblyId": "SYS-DASH",
+      "name": "Instrument panel",
+      "lift": [
+        -500,
+        0,
+        300
+      ],
+      "config": null,
+      "componentIds": [
+        "LR-S2A-4187-332467"
+      ]
+    },
+    {
+      "partId": "speedometer",
+      "assemblyId": "SYS-DASH",
+      "name": "Speedometer, miles",
+      "lift": [
+        -560,
+        0,
+        300
+      ],
+      "config": null,
+      "componentIds": [
+        "LR-S2A-4187-279340",
+        "LR-S2A-4187-270716"
+      ]
+    },
+    {
+      "partId": "gauge-panel",
+      "assemblyId": "SYS-DASH",
+      "name": "Gauge and ammeter panel (fuel gauge, ammeter, headlamp-beam light)",
+      "lift": [
+        -560,
+        0,
+        300
+      ],
+      "config": null,
+      "componentIds": [
+        "LR-S2A-4187-519827"
+      ]
+    },
+    {
+      "partId": "warning-lights",
+      "assemblyId": "SYS-DASH",
+      "name": "Warning lights: oil, charging, heater plug, fuel",
+      "lift": [
+        -560,
+        0,
+        360
+      ],
+      "config": null,
+      "componentIds": [
+        "LR-S2A-4187-519740",
+        "LR-S2A-4187-519743",
+        "LR-S2A-4187-519744",
+        "LR-S2A-4187-519742"
+      ]
+    },
+    {
+      "partId": "dash-switches",
+      "assemblyId": "SYS-DASH",
+      "name": "Switches: starter-heater plug, lamps, panel lights; ignition lock",
+      "lift": [
+        -560,
+        0,
+        240
+      ],
+      "config": null,
+      "componentIds": [
+        "LR-S2A-4187-530071",
+        "LR-S2A-4187-519775",
+        "LR-S2A-4187-240908",
+        "LR-S2A-4187-59895",
+        "LR-S2A-4187-273937"
+      ]
+    },
+    {
+      "partId": "steering",
+      "assemblyId": "SYS-STEERING",
+      "name": "Steering wheel and column (LHD)",
+      "lift": [
+        -700,
+        0,
+        900
+      ],
+      "config": null,
+      "componentIds": []
+    },
+    {
+      "partId": "seats",
+      "assemblyId": "SYS-BODY-CAB",
+      "name": "Seat base and seats",
+      "lift": [
+        0,
+        0,
+        600
+      ],
+      "config": null,
+      "componentIds": []
+    },
+    {
+      "partId": "rear-floor",
+      "assemblyId": "SYS-BODY-REAR",
+      "name": "Rear floor, complete (with cross-members)",
+      "lift": [
+        -300,
+        0,
+        600
+      ],
+      "config": null,
+      "componentIds": [
+        "LR-S2A-4187-330617"
+      ]
+    },
+    {
+      "partId": "rear-side-left",
+      "assemblyId": "SYS-BODY-REAR",
+      "name": "Side and wheelarch complete, left",
+      "lift": [
+        -300,
+        700,
+        900
+      ],
+      "config": null,
+      "componentIds": [
+        "LR-S2A-4187-330664"
+      ]
+    },
+    {
+      "partId": "rear-capping-left",
+      "assemblyId": "SYS-BODY-REAR",
+      "name": "Capping for body top, side, left",
+      "lift": [
+        -300,
+        700,
+        1250
+      ],
+      "config": null,
+      "componentIds": [
+        "LR-S2A-4187-330841"
+      ]
+    },
+    {
+      "partId": "rear-side-right",
+      "assemblyId": "SYS-BODY-REAR",
+      "name": "Side and wheelarch complete, right",
+      "lift": [
+        -300,
+        -700,
+        900
+      ],
+      "config": null,
+      "componentIds": [
+        "LR-S2A-4187-330663"
+      ]
+    },
+    {
+      "partId": "rear-capping-right",
+      "assemblyId": "SYS-BODY-REAR",
+      "name": "Capping for body top, side, right",
+      "lift": [
+        -300,
+        -700,
+        1250
+      ],
+      "config": null,
+      "componentIds": [
+        "LR-S2A-4187-330840"
+      ]
+    },
+    {
+      "partId": "rear-front-panel",
+      "assemblyId": "SYS-BODY-REAR",
+      "name": "Front panel for rear body",
+      "lift": [
+        -300,
+        0,
+        900
+      ],
+      "config": null,
+      "componentIds": [
+        "LR-S2A-4187-330243"
+      ]
+    },
+    {
+      "partId": "rear-front-capping",
+      "assemblyId": "SYS-BODY-REAR",
+      "name": "Capping for body, front panel",
+      "lift": [
+        -300,
+        0,
+        1250
+      ],
+      "config": null,
+      "componentIds": [
+        "LR-S2A-4187-330245"
+      ]
+    },
+    {
+      "partId": "tailboard",
+      "assemblyId": "SYS-BODY-REAR",
+      "name": "Tailboard",
+      "lift": [
+        -900,
+        0,
+        100
+      ],
+      "config": null,
+      "componentIds": [
+        "LR-S2A-4187-330952",
+        "LR-S2A-4187-330416",
+        "LR-S2A-4187-330411",
+        "LR-S2A-4187-330412"
+      ]
+    },
+    {
+      "partId": "plate-lamp",
+      "assemblyId": "SYS-LAMPS",
+      "name": "Number plate lamp",
+      "lift": [
+        -900,
+        -200,
+        200
+      ],
+      "config": null,
+      "componentIds": [
+        "LR-S2A-4187-234213"
+      ]
+    },
+    {
+      "partId": "roof",
+      "assemblyId": "SYS-BODY-ROOF",
+      "name": "Roof panel (white, on frame), as fitted now",
+      "lift": [
+        0,
+        0,
+        1500
+      ],
+      "config": "roof",
+      "componentIds": []
+    },
+    {
+      "partId": "sidepanel-cab-left",
+      "assemblyId": "SYS-BODY-SIDES",
+      "name": "Removable side panel, cab, left",
+      "lift": [
+        0,
+        900,
+        600
+      ],
+      "config": "sides",
+      "componentIds": []
+    },
+    {
+      "partId": "sidepanel-rear-left",
+      "assemblyId": "SYS-BODY-SIDES",
+      "name": "Removable side panel, rear body, left",
+      "lift": [
+        0,
+        1000,
+        700
+      ],
+      "config": "sides",
+      "componentIds": []
+    },
+    {
+      "partId": "sidepanel-cab-right",
+      "assemblyId": "SYS-BODY-SIDES",
+      "name": "Removable side panel, cab, right",
+      "lift": [
+        0,
+        -900,
+        600
+      ],
+      "config": "sides",
+      "componentIds": []
+    },
+    {
+      "partId": "sidepanel-rear-right",
+      "assemblyId": "SYS-BODY-SIDES",
+      "name": "Removable side panel, rear body, right",
+      "lift": [
+        0,
+        -1000,
+        700
+      ],
+      "config": "sides",
+      "componentIds": []
+    },
+    {
+      "partId": "rollbar-L",
+      "assemblyId": "SYS-BODY-ROOF",
+      "name": "Roof frame posts",
+      "lift": [
+        0,
+        300,
+        1200
+      ],
+      "config": "roof",
+      "componentIds": []
+    },
+    {
+      "partId": "foglamp-L",
+      "assemblyId": "SYS-LAMPS",
+      "name": "Fog lamp on stalk, grille panel corner (accessory, as fitted now)",
+      "lift": [
+        800,
+        150,
+        200
+      ],
+      "config": null,
+      "componentIds": []
+    },
+    {
+      "partId": "rollbar-R",
+      "assemblyId": "SYS-BODY-ROOF",
+      "name": "Roof frame posts",
+      "lift": [
+        0,
+        -300,
+        1200
+      ],
+      "config": "roof",
+      "componentIds": []
+    },
+    {
+      "partId": "foglamp-R",
+      "assemblyId": "SYS-LAMPS",
+      "name": "Fog lamp on stalk, grille panel corner (accessory, as fitted now)",
+      "lift": [
+        800,
+        -150,
+        200
+      ],
+      "config": null,
+      "componentIds": []
+    },
+    {
+      "partId": "tow-hitch",
+      "assemblyId": "SYS-CHASSIS",
+      "name": "Rear cross-member and tow hitch",
+      "lift": [
+        -700,
+        0,
+        -300
+      ],
+      "config": null,
+      "componentIds": []
+    },
+    {
+      "partId": "spare-wheel",
+      "assemblyId": "SYS-WHEELS",
+      "name": "Spare wheel, carried upright behind the seats (as fitted now)",
+      "lift": [
+        0,
+        0,
+        1100
+      ],
+      "config": null,
+      "componentIds": []
+    },
+    {
+      "partId": "step-L",
+      "assemblyId": "SYS-CHASSIS",
+      "name": "Side step, left",
+      "lift": [
+        0,
+        500,
+        -300
+      ],
+      "config": null,
+      "componentIds": []
+    },
+    {
+      "partId": "step-R",
+      "assemblyId": "SYS-CHASSIS",
+      "name": "Side step, right",
+      "lift": [
+        0,
+        -500,
+        -300
+      ],
+      "config": null,
+      "componentIds": []
+    }
+  ],
+  "views": [
+    {
+      "azimuth": 34,
+      "label": "front left",
+      "anchors": {
+        "chassis-frame": [
+          505,
+          396
+        ],
+        "spring-front-left": [
+          569,
+          505
+        ],
+        "spring-rear-left": [
+          342,
+          336
+        ],
+        "spring-front-right": [
+          671,
+          470
+        ],
+        "spring-rear-right": [
+          444,
+          302
+        ],
+        "bumper-front": [
+          680,
+          524
+        ],
+        "AX-FRONT": [
+          620,
+          491
+        ],
+        "AX-REAR": [
+          393,
+          322
+        ],
+        "propshaft-front": [
+          568,
+          464
+        ],
+        "propshaft-rear": [
+          449,
+          376
+        ],
+        "wheel-front-L": [
+          516,
+          526
+        ],
+        "wheel-front-R": [
+          724,
+          456
+        ],
+        "wheel-rear-L": [
+          289,
+          357
+        ],
+        "wheel-rear-R": [
+          497,
+          287
+        ],
+        "engine-block": [
+          611,
+          439
+        ],
+        "rocker-cover-in-car": [
+          611,
+          403
+        ],
+        "radiator": [
+          649,
+          455
+        ],
+        "gearbox": [
+          566,
+          425
+        ],
+        "transferbox": [
+          530,
+          422
+        ],
+        "exhaust": [
+          496,
+          355
+        ],
+        "front-panel": [
+          656,
+          460
+        ],
+        "badge": [
+          657,
+          427
+        ],
+        "wing-top-left": [
+          548,
+          428
+        ],
+        "wing-outer-left": [
+          526,
+          461
+        ],
+        "wing-front-left": [
+          589,
+          491
+        ],
+        "headlamp-left": [
+          626,
+          453
+        ],
+        "indicator-left": [
+          577,
+          472
+        ],
+        "sidelamp-left": [
+          591,
+          467
+        ],
+        "mirror-left": [
+          479,
+          390
+        ],
+        "door-left": [
+          436,
+          387
+        ],
+        "rearlamp-left": [
+          223,
+          219
+        ],
+        "rearindicator-left": [
+          223,
+          205
+        ],
+        "wing-top-right": [
+          708,
+          374
+        ],
+        "wing-outer-right": [
+          730,
+          392
+        ],
+        "wing-front-right": [
+          750,
+          437
+        ],
+        "headlamp-right": [
+          690,
+          431
+        ],
+        "indicator-right": [
+          764,
+          408
+        ],
+        "sidelamp-right": [
+          750,
+          413
+        ],
+        "mirror-right": [
+          698,
+          316
+        ],
+        "door-right": [
+          640,
+          319
+        ],
+        "rearlamp-right": [
+          410,
+          156
+        ],
+        "rearindicator-right": [
+          410,
+          142
+        ],
+        "bonnet": [
+          628,
+          398
+        ],
+        "bulkhead": [
+          579,
+          390
+        ],
+        "windscreen": [
+          570,
+          320
+        ],
+        "vent-flap-L": [
+          535,
+          380
+        ],
+        "vent-flap-R": [
+          632,
+          347
+        ],
+        "dashboard": [
+          564,
+          353
+        ],
+        "instrument-panel": [
+          555,
+          365
+        ],
+        "speedometer": [
+          539,
+          369
+        ],
+        "gauge-panel": [
+          568,
+          359
+        ],
+        "warning-lights": [
+          554,
+          357
+        ],
+        "dash-switches": [
+          554,
+          366
+        ],
+        "steering": [
+          495,
+          345
+        ],
+        "seats": [
+          525,
+          363
+        ],
+        "rear-floor": [
+          411,
+          301
+        ],
+        "rear-side-left": [
+          311,
+          299
+        ],
+        "rear-capping-left": [
+          311,
+          259
+        ],
+        "rear-side-right": [
+          510,
+          232
+        ],
+        "rear-capping-right": [
+          510,
+          192
+        ],
+        "rear-front-panel": [
+          498,
+          329
+        ],
+        "rear-front-capping": [
+          498,
+          290
+        ],
+        "tailboard": [
+          318,
+          191
+        ],
+        "plate-lamp": [
+          391,
+          133
+        ],
+        "roof": [
+          480,
+          189
+        ],
+        "sidepanel-cab-left": [
+          437,
+          311
+        ],
+        "sidepanel-rear-left": [
+          347,
+          244
+        ],
+        "sidepanel-cab-right": [
+          639,
+          243
+        ],
+        "sidepanel-rear-right": [
+          548,
+          176
+        ],
+        "rollbar-L": [
+          401,
+          306
+        ],
+        "foglamp-L": [
+          633,
+          501
+        ],
+        "rollbar-R": [
+          596,
+          240
+        ],
+        "foglamp-R": [
+          706,
+          477
+        ],
+        "tow-hitch": [
+          313,
+          247
+        ],
+        "spare-wheel": [
+          544,
+          289
+        ],
+        "step-L": [
+          426,
+          447
+        ],
+        "step-R": [
+          625,
+          380
+        ]
+      },
+      "svgPath": "models/vehicle-109-iia-034.svg",
+      "screenUnits": {
+        "x": [
+          0.08,
+          0.06
+        ],
+        "y": [
+          -0.12,
+          0.04
+        ],
+        "z": [
+          0,
+          -0.13
+        ]
+      }
+    },
+    {
+      "azimuth": 124,
+      "label": "rear left",
+      "anchors": {
+        "chassis-frame": [
+          508,
+          397
+        ],
+        "spring-front-left": [
+          732,
+          369
+        ],
+        "spring-rear-left": [
+          363,
+          493
+        ],
+        "spring-front-right": [
+          657,
+          313
+        ],
+        "spring-rear-right": [
+          288,
+          437
+        ],
+        "bumper-front": [
+          792,
+          300
+        ],
+        "AX-FRONT": [
+          695,
+          344
+        ],
+        "AX-REAR": [
+          325,
+          469
+        ],
+        "propshaft-front": [
+          645,
+          368
+        ],
+        "propshaft-rear": [
+          452,
+          433
+        ],
+        "wheel-front-L": [
+          771,
+          401
+        ],
+        "wheel-front-R": [
+          618,
+          287
+        ],
+        "wheel-rear-L": [
+          402,
+          526
+        ],
+        "wheel-rear-R": [
+          249,
+          412
+        ],
+        "engine-block": [
+          681,
+          299
+        ],
+        "rocker-cover-in-car": [
+          681,
+          259
+        ],
+        "radiator": [
+          743,
+          265
+        ],
+        "gearbox": [
+          608,
+          345
+        ],
+        "transferbox": [
+          567,
+          381
+        ],
+        "exhaust": [
+          398,
+          411
+        ],
+        "front-panel": [
+          753,
+          261
+        ],
+        "badge": [
+          755,
+          224
+        ],
+        "wing-top-left": [
+          767,
+          279
+        ],
+        "wing-outer-left": [
+          783,
+          318
+        ],
+        "wing-front-left": [
+          835,
+          290
+        ],
+        "headlamp-left": [
+          781,
+          256
+        ],
+        "indicator-left": [
+          846,
+          271
+        ],
+        "sidelamp-left": [
+          836,
+          263
+        ],
+        "mirror-left": [
+          725,
+          295
+        ],
+        "door-left": [
+          637,
+          361
+        ],
+        "rearlamp-left": [
+          271,
+          476
+        ],
+        "rearindicator-left": [
+          271,
+          461
+        ],
+        "wing-top-right": [
+          649,
+          191
+        ],
+        "wing-outer-right": [
+          632,
+          206
+        ],
+        "wing-front-right": [
+          717,
+          202
+        ],
+        "headlamp-right": [
+          733,
+          221
+        ],
+        "indicator-right": [
+          708,
+          168
+        ],
+        "sidelamp-right": [
+          718,
+          176
+        ],
+        "mirror-right": [
+          563,
+          175
+        ],
+        "door-right": [
+          486,
+          249
+        ],
+        "rearlamp-right": [
+          132,
+          374
+        ],
+        "rearindicator-right": [
+          132,
+          358
+        ],
+        "bonnet": [
+          708,
+          232
+        ],
+        "bulkhead": [
+          628,
+          289
+        ],
+        "windscreen": [
+          615,
+          224
+        ],
+        "vent-flap-L": [
+          671,
+          281
+        ],
+        "vent-flap-R": [
+          599,
+          228
+        ],
+        "dashboard": [
+          604,
+          270
+        ],
+        "instrument-panel": [
+          589,
+          294
+        ],
+        "speedometer": [
+          597,
+          304
+        ],
+        "gauge-panel": [
+          576,
+          288
+        ],
+        "warning-lights": [
+          587,
+          288
+        ],
+        "dash-switches": [
+          587,
+          297
+        ],
+        "steering": [
+          612,
+          294
+        ],
+        "seats": [
+          541,
+          333
+        ],
+        "rear-floor": [
+          355,
+          420
+        ],
+        "rear-side-left": [
+          428,
+          436
+        ],
+        "rear-capping-left": [
+          428,
+          392
+        ],
+        "rear-side-right": [
+          281,
+          327
+        ],
+        "rear-capping-right": [
+          281,
+          283
+        ],
+        "rear-front-panel": [
+          497,
+          332
+        ],
+        "rear-front-capping": [
+          497,
+          290
+        ],
+        "tailboard": [
+          204,
+          427
+        ],
+        "plate-lamp": [
+          139,
+          355
+        ],
+        "roof": [
+          468,
+          203
+        ],
+        "sidepanel-cab-left": [
+          636,
+          277
+        ],
+        "sidepanel-rear-left": [
+          489,
+          326
+        ],
+        "sidepanel-cab-right": [
+          487,
+          166
+        ],
+        "sidepanel-rear-right": [
+          340,
+          216
+        ],
+        "rollbar-L": [
+          569,
+          324
+        ],
+        "foglamp-L": [
+          803,
+          294
+        ],
+        "rollbar-R": [
+          425,
+          217
+        ],
+        "foglamp-R": [
+          749,
+          254
+        ],
+        "tow-hitch": [
+          196,
+          495
+        ],
+        "spare-wheel": [
+          448,
+          287
+        ],
+        "step-L": [
+          615,
+          443
+        ],
+        "step-R": [
+          468,
+          334
+        ]
+      },
+      "svgPath": "models/vehicle-109-iia-124.svg",
+      "screenUnits": {
+        "x": [
+          0.13,
+          -0.04
+        ],
+        "y": [
+          0.09,
+          0.07
+        ],
+        "z": [
+          0,
+          -0.14
+        ]
+      }
+    },
+    {
+      "azimuth": 214,
+      "label": "rear right",
+      "anchors": {
+        "chassis-frame": [
+          495,
+          389
+        ],
+        "spring-front-left": [
+          431,
+          293
+        ],
+        "spring-rear-left": [
+          658,
+          461
+        ],
+        "spring-front-right": [
+          329,
+          327
+        ],
+        "spring-rear-right": [
+          556,
+          496
+        ],
+        "bumper-front": [
+          320,
+          258
+        ],
+        "AX-FRONT": [
+          380,
+          313
+        ],
+        "AX-REAR": [
+          607,
+          482
+        ],
+        "propshaft-front": [
+          432,
+          331
+        ],
+        "propshaft-rear": [
+          551,
+          419
+        ],
+        "wheel-front-L": [
+          484,
+          278
+        ],
+        "wheel-front-R": [
+          276,
+          348
+        ],
+        "wheel-rear-L": [
+          711,
+          447
+        ],
+        "wheel-rear-R": [
+          503,
+          517
+        ],
+        "engine-block": [
+          389,
+          274
+        ],
+        "rocker-cover-in-car": [
+          389,
+          237
+        ],
+        "radiator": [
+          351,
+          234
+        ],
+        "gearbox": [
+          434,
+          327
+        ],
+        "transferbox": [
+          470,
+          361
+        ],
+        "exhaust": [
+          504,
+          448
+        ],
+        "front-panel": [
+          344,
+          229
+        ],
+        "badge": [
+          343,
+          195
+        ],
+        "wing-top-left": [
+          452,
+          184
+        ],
+        "wing-outer-left": [
+          474,
+          202
+        ],
+        "wing-front-left": [
+          411,
+          185
+        ],
+        "headlamp-left": [
+          374,
+          197
+        ],
+        "indicator-left": [
+          423,
+          156
+        ],
+        "sidelamp-left": [
+          409,
+          160
+        ],
+        "mirror-left": [
+          521,
+          184
+        ],
+        "door-left": [
+          564,
+          263
+        ],
+        "rearlamp-left": [
+          777,
+          428
+        ],
+        "rearindicator-left": [
+          777,
+          414
+        ],
+        "wing-top-right": [
+          292,
+          238
+        ],
+        "wing-outer-right": [
+          270,
+          271
+        ],
+        "wing-front-right": [
+          250,
+          239
+        ],
+        "headlamp-right": [
+          310,
+          219
+        ],
+        "indicator-right": [
+          236,
+          219
+        ],
+        "sidelamp-right": [
+          250,
+          214
+        ],
+        "mirror-right": [
+          302,
+          258
+        ],
+        "door-right": [
+          360,
+          332
+        ],
+        "rearlamp-right": [
+          590,
+          491
+        ],
+        "rearindicator-right": [
+          590,
+          478
+        ],
+        "bonnet": [
+          372,
+          209
+        ],
+        "bulkhead": [
+          421,
+          273
+        ],
+        "windscreen": [
+          430,
+          216
+        ],
+        "vent-flap-L": [
+          465,
+          224
+        ],
+        "vent-flap-R": [
+          368,
+          256
+        ],
+        "dashboard": [
+          436,
+          259
+        ],
+        "instrument-panel": [
+          445,
+          283
+        ],
+        "speedometer": [
+          461,
+          280
+        ],
+        "gauge-panel": [
+          432,
+          290
+        ],
+        "warning-lights": [
+          446,
+          278
+        ],
+        "dash-switches": [
+          446,
+          286
+        ],
+        "steering": [
+          505,
+          242
+        ],
+        "seats": [
+          475,
+          325
+        ],
+        "rear-floor": [
+          589,
+          433
+        ],
+        "rear-side-left": [
+          689,
+          364
+        ],
+        "rear-capping-left": [
+          689,
+          324
+        ],
+        "rear-side-right": [
+          490,
+          431
+        ],
+        "rear-capping-right": [
+          490,
+          391
+        ],
+        "rear-front-panel": [
+          502,
+          331
+        ],
+        "rear-front-capping": [
+          502,
+          293
+        ],
+        "tailboard": [
+          682,
+          461
+        ],
+        "plate-lamp": [
+          609,
+          463
+        ],
+        "roof": [
+          520,
+          218
+        ],
+        "sidepanel-cab-left": [
+          563,
+          187
+        ],
+        "sidepanel-rear-left": [
+          653,
+          254
+        ],
+        "sidepanel-cab-right": [
+          361,
+          255
+        ],
+        "sidepanel-rear-right": [
+          452,
+          322
+        ],
+        "rollbar-L": [
+          599,
+          243
+        ],
+        "foglamp-L": [
+          367,
+          225
+        ],
+        "rollbar-R": [
+          404,
+          308
+        ],
+        "foglamp-R": [
+          294,
+          250
+        ],
+        "tow-hitch": [
+          687,
+          525
+        ],
+        "spare-wheel": [
+          456,
+          336
+        ],
+        "step-L": [
+          574,
+          342
+        ],
+        "step-R": [
+          375,
+          410
+        ]
+      },
+      "svgPath": "models/vehicle-109-iia-214.svg",
+      "screenUnits": {
+        "x": [
+          -0.08,
+          -0.06
+        ],
+        "y": [
+          0.12,
+          -0.04
+        ],
+        "z": [
+          0,
+          -0.13
+        ]
+      }
+    },
+    {
+      "azimuth": 304,
+      "label": "front right",
+      "anchors": {
+        "chassis-frame": [
+          492,
+          402
+        ],
+        "spring-front-left": [
+          268,
+          444
+        ],
+        "spring-rear-left": [
+          637,
+          319
+        ],
+        "spring-front-right": [
+          343,
+          500
+        ],
+        "spring-rear-right": [
+          712,
+          375
+        ],
+        "bumper-front": [
+          208,
+          496
+        ],
+        "AX-FRONT": [
+          305,
+          476
+        ],
+        "AX-REAR": [
+          675,
+          351
+        ],
+        "propshaft-front": [
+          355,
+          442
+        ],
+        "propshaft-rear": [
+          548,
+          377
+        ],
+        "wheel-front-L": [
+          229,
+          419
+        ],
+        "wheel-front-R": [
+          382,
+          533
+        ],
+        "wheel-rear-L": [
+          598,
+          294
+        ],
+        "wheel-rear-R": [
+          751,
+          408
+        ],
+        "engine-block": [
+          319,
+          421
+        ],
+        "rocker-cover-in-car": [
+          319,
+          381
+        ],
+        "radiator": [
+          257,
+          428
+        ],
+        "gearbox": [
+          392,
+          418
+        ],
+        "transferbox": [
+          433,
+          415
+        ],
+        "exhaust": [
+          602,
+          407
+        ],
+        "front-panel": [
+          247,
+          432
+        ],
+        "badge": [
+          245,
+          396
+        ],
+        "wing-top-left": [
+          233,
+          331
+        ],
+        "wing-outer-left": [
+          217,
+          347
+        ],
+        "wing-front-left": [
+          165,
+          389
+        ],
+        "headlamp-left": [
+          219,
+          395
+        ],
+        "indicator-left": [
+          154,
+          355
+        ],
+        "sidelamp-left": [
+          164,
+          363
+        ],
+        "mirror-left": [
+          275,
+          272
+        ],
+        "door-left": [
+          363,
+          290
+        ],
+        "rearlamp-left": [
+          729,
+          172
+        ],
+        "rearindicator-left": [
+          729,
+          157
+        ],
+        "wing-top-right": [
+          351,
+          419
+        ],
+        "wing-outer-right": [
+          368,
+          459
+        ],
+        "wing-front-right": [
+          283,
+          476
+        ],
+        "headlamp-right": [
+          267,
+          430
+        ],
+        "indicator-right": [
+          292,
+          458
+        ],
+        "sidelamp-right": [
+          282,
+          450
+        ],
+        "mirror-right": [
+          437,
+          392
+        ],
+        "door-right": [
+          514,
+          402
+        ],
+        "rearlamp-right": [
+          868,
+          275
+        ],
+        "rearindicator-right": [
+          868,
+          259
+        ],
+        "bonnet": [
+          292,
+          372
+        ],
+        "bulkhead": [
+          372,
+          376
+        ],
+        "windscreen": [
+          385,
+          302
+        ],
+        "vent-flap-L": [
+          329,
+          319
+        ],
+        "vent-flap-R": [
+          401,
+          372
+        ],
+        "dashboard": [
+          396,
+          340
+        ],
+        "instrument-panel": [
+          411,
+          354
+        ],
+        "speedometer": [
+          403,
+          346
+        ],
+        "gauge-panel": [
+          424,
+          362
+        ],
+        "warning-lights": [
+          413,
+          347
+        ],
+        "dash-switches": [
+          413,
+          356
+        ],
+        "steering": [
+          388,
+          288
+        ],
+        "seats": [
+          459,
+          360
+        ],
+        "rear-floor": [
+          645,
+          323
+        ],
+        "rear-side-left": [
+          572,
+          229
+        ],
+        "rear-capping-left": [
+          572,
+          185
+        ],
+        "rear-side-right": [
+          719,
+          338
+        ],
+        "rear-capping-right": [
+          719,
+          294
+        ],
+        "rear-front-panel": [
+          503,
+          330
+        ],
+        "rear-front-capping": [
+          503,
+          288
+        ],
+        "tailboard": [
+          796,
+          227
+        ],
+        "plate-lamp": [
+          861,
+          236
+        ],
+        "roof": [
+          532,
+          181
+        ],
+        "sidepanel-cab-left": [
+          364,
+          207
+        ],
+        "sidepanel-rear-left": [
+          511,
+          158
+        ],
+        "sidepanel-cab-right": [
+          513,
+          318
+        ],
+        "sidepanel-rear-right": [
+          660,
+          269
+        ],
+        "rollbar-L": [
+          431,
+          216
+        ],
+        "foglamp-L": [
+          197,
+          440
+        ],
+        "rollbar-R": [
+          575,
+          322
+        ],
+        "foglamp-R": [
+          251,
+          480
+        ],
+        "tow-hitch": [
+          804,
+          290
+        ],
+        "spare-wheel": [
+          552,
+          336
+        ],
+        "step-L": [
+          385,
+          361
+        ],
+        "step-R": [
+          532,
+          471
+        ]
+      },
+      "svgPath": "models/vehicle-109-iia-304.svg",
+      "screenUnits": {
+        "x": [
+          -0.13,
+          0.04
+        ],
+        "y": [
+          -0.09,
+          -0.07
+        ],
+        "z": [
+          0,
+          -0.14
+        ]
+      }
+    }
+  ]
+}

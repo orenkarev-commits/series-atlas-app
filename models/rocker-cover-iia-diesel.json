@@ -1,0 +1,118 @@
+{
+  "modelId": "LM-ROCKER-COVER-IIA-DIESEL",
+  "svgPath": "models/rocker-cover-iia-diesel.svg",
+  "geometryAccuracy": "G1_visual_approximation",
+  "evidence": {
+    "sourceId": "SRC-0008",
+    "figure": "4187 p.122",
+    "items": "27-32, 37-40"
+  },
+  "liftUnitScreen": [
+    0,
+    -1.24
+  ],
+  "instances": [
+    {
+      "instanceId": "I-30",
+      "componentId": "LR-S2A-4187-247606",
+      "callout": "30",
+      "explodeLift": -46
+    },
+    {
+      "instanceId": "I-27",
+      "componentId": "LR-S2A-4187-518719",
+      "callout": "27",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "I-40",
+      "componentId": "LR-S2A-4187-232037",
+      "callout": "40",
+      "explodeLift": 40
+    },
+    {
+      "instanceId": "I-38",
+      "componentId": "LR-S2A-4187-268887",
+      "callout": "38",
+      "explodeLift": 54
+    },
+    {
+      "instanceId": "I-28",
+      "componentId": "LR-S2A-4187-247634",
+      "callout": "28",
+      "explodeLift": 58
+    },
+    {
+      "instanceId": "I-31-1",
+      "componentId": "LR-S2A-4187-232038",
+      "callout": "31",
+      "explodeLift": 64
+    },
+    {
+      "instanceId": "I-31-2",
+      "componentId": "LR-S2A-4187-232038",
+      "callout": "31",
+      "explodeLift": 64
+    },
+    {
+      "instanceId": "I-31-3",
+      "componentId": "LR-S2A-4187-232038",
+      "callout": "31",
+      "explodeLift": 64
+    },
+    {
+      "instanceId": "I-39",
+      "componentId": "LR-S2A-4187-515291",
+      "callout": "39",
+      "explodeLift": 70
+    },
+    {
+      "instanceId": "I-29-1",
+      "componentId": "LR-S2A-4187-73350",
+      "callout": "29",
+      "explodeLift": 84
+    },
+    {
+      "instanceId": "I-29-2",
+      "componentId": "LR-S2A-4187-73350",
+      "callout": "29",
+      "explodeLift": 84
+    },
+    {
+      "instanceId": "I-29-3",
+      "componentId": "LR-S2A-4187-73350",
+      "callout": "29",
+      "explodeLift": 84
+    },
+    {
+      "instanceId": "I-29-4",
+      "componentId": "LR-S2A-4187-73350",
+      "callout": "29",
+      "explodeLift": 84
+    },
+    {
+      "instanceId": "I-32-1",
+      "componentId": "LR-S2A-4187-247121",
+      "callout": "32",
+      "explodeLift": 96
+    },
+    {
+      "instanceId": "I-32-2",
+      "componentId": "LR-S2A-4187-247121",
+      "callout": "32",
+      "explodeLift": 96
+    },
+    {
+      "instanceId": "I-32-3",
+      "componentId": "LR-S2A-4187-247121",
+      "callout": "32",
+      "explodeLift": 96
+    },
+    {
+      "instanceId": "I-37",
+      "componentId": "LR-S2A-4187-514315",
+      "callout": "37",
+      "explodeLift": 104
+    }
+  ]
+}

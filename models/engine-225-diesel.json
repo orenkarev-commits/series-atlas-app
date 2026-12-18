@@ -1,0 +1,526 @@
+{
+  "modelId": "LM-ENGINE-225-DIESEL",
+  "svgPath": "models/engine-225-diesel.svg",
+  "geometryAccuracy": "G1_visual_approximation",
+  "evidence": {
+    "sourceId": "SRC-0008",
+    "figure": "4187 pp. 117–149 (2¼ diesel engine)",
+    "items": "main parts"
+  },
+  "liftUnitScreen": [
+    0,
+    -0.28
+  ],
+  "instances": [
+    {
+      "instanceId": "rocker-cover",
+      "componentId": "LR-S2A-4187-518719",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "breather",
+      "componentId": "LR-S2A-4187-514315",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "cover-gasket",
+      "componentId": "LR-S2A-4187-247606",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "rocker-shaft",
+      "componentId": "LR-S2A-4187-524841",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "rocker-bracket-1",
+      "componentId": "LR-S2A-4187-523181",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "rocker-bracket-2",
+      "componentId": "LR-S2A-4187-523181",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "rocker-bracket-3",
+      "componentId": "LR-S2A-4187-523181",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "rocker-bracket-4",
+      "componentId": "LR-S2A-4187-523181",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "rocker-bracket-5",
+      "componentId": "LR-S2A-4187-523181",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "rocker-1-in",
+      "componentId": "LR-S2A-4187-274774",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "rocker-1-ex",
+      "componentId": "LR-S2A-4187-274772",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "rocker-2-in",
+      "componentId": "LR-S2A-4187-274774",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "rocker-2-ex",
+      "componentId": "LR-S2A-4187-274772",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "rocker-3-in",
+      "componentId": "LR-S2A-4187-274774",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "rocker-3-ex",
+      "componentId": "LR-S2A-4187-274772",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "rocker-4-in",
+      "componentId": "LR-S2A-4187-274774",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "rocker-4-ex",
+      "componentId": "LR-S2A-4187-274772",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "pushrod-1",
+      "componentId": "LR-S2A-4187-275573",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "pushrod-2",
+      "componentId": "LR-S2A-4187-275573",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "pushrod-3",
+      "componentId": "LR-S2A-4187-275573",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "pushrod-4",
+      "componentId": "LR-S2A-4187-275573",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "pushrod-5",
+      "componentId": "LR-S2A-4187-275573",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "pushrod-6",
+      "componentId": "LR-S2A-4187-275573",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "pushrod-7",
+      "componentId": "LR-S2A-4187-275573",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "pushrod-8",
+      "componentId": "LR-S2A-4187-275573",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "spring-1",
+      "componentId": "LR-S2A-4187-276609",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "valve-1",
+      "componentId": "LR-S2A-4187-527240",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "spring-2",
+      "componentId": "LR-S2A-4187-276609",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "valve-2",
+      "componentId": "LR-S2A-4187-525975",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "spring-3",
+      "componentId": "LR-S2A-4187-276609",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "valve-3",
+      "componentId": "LR-S2A-4187-527240",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "spring-4",
+      "componentId": "LR-S2A-4187-276609",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "valve-4",
+      "componentId": "LR-S2A-4187-525975",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "spring-5",
+      "componentId": "LR-S2A-4187-276609",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "valve-5",
+      "componentId": "LR-S2A-4187-527240",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "spring-6",
+      "componentId": "LR-S2A-4187-276609",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "valve-6",
+      "componentId": "LR-S2A-4187-525975",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "spring-7",
+      "componentId": "LR-S2A-4187-276609",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "valve-7",
+      "componentId": "LR-S2A-4187-527240",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "spring-8",
+      "componentId": "LR-S2A-4187-276609",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "valve-8",
+      "componentId": "LR-S2A-4187-525975",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "head",
+      "componentId": "LR-S2A-4187-523208",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "heater-plug-1",
+      "componentId": "LR-S2A-4187-510078",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "heater-plug-2",
+      "componentId": "LR-S2A-4187-510078",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "heater-plug-3",
+      "componentId": "LR-S2A-4187-510078",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "heater-plug-4",
+      "componentId": "LR-S2A-4187-510078",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "injector-1",
+      "componentId": "LR-S2A-4187-515552",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "injector-2",
+      "componentId": "LR-S2A-4187-515552",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "injector-3",
+      "componentId": "LR-S2A-4187-515552",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "injector-4",
+      "componentId": "LR-S2A-4187-515552",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "head-gasket",
+      "componentId": "LR-S2A-4187-523143",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "block",
+      "componentId": "LR-S2A-4187-518725",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "tappet-1",
+      "componentId": "LR-S2A-4187-507829",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "tappet-2",
+      "componentId": "LR-S2A-4187-507829",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "tappet-3",
+      "componentId": "LR-S2A-4187-507829",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "tappet-4",
+      "componentId": "LR-S2A-4187-507829",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "tappet-5",
+      "componentId": "LR-S2A-4187-507829",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "tappet-6",
+      "componentId": "LR-S2A-4187-507829",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "tappet-7",
+      "componentId": "LR-S2A-4187-507829",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "tappet-8",
+      "componentId": "LR-S2A-4187-507829",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "piston-1",
+      "componentId": "LR-S2A-4187-520237",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "conrod-1",
+      "componentId": "LR-S2A-4187-527169",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "piston-2",
+      "componentId": "LR-S2A-4187-520237",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "conrod-2",
+      "componentId": "LR-S2A-4187-527169",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "piston-3",
+      "componentId": "LR-S2A-4187-520237",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "conrod-3",
+      "componentId": "LR-S2A-4187-527169",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "piston-4",
+      "componentId": "LR-S2A-4187-520237",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "conrod-4",
+      "componentId": "LR-S2A-4187-527169",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "crank",
+      "componentId": "LR-S2A-4187-527167",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "main-bearing-1",
+      "componentId": "LR-S2A-4187-518748",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "main-bearing-2",
+      "componentId": "LR-S2A-4187-518748",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "main-bearing-3",
+      "componentId": "LR-S2A-4187-518753",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "flywheel",
+      "componentId": "LR-S2A-4187-516082",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "clutch",
+      "componentId": "LR-S2A-4187-242130",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "camshaft",
+      "componentId": "LR-S2A-4187-274711",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "cam-chain",
+      "componentId": "LR-S2A-4187-09156",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "tensioner",
+      "componentId": "LR-S2A-4187-247912",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "front-cover",
+      "componentId": "LR-S2A-4187-514451",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "oil-pump",
+      "componentId": "LR-S2A-4187-513640",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "sump",
+      "componentId": "LR-S2A-4187-247522",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "water-pump",
+      "componentId": "LR-S2A-4187-530477",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "thermostat",
+      "componentId": "LR-S2A-4187-504736",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "lift-pump",
+      "componentId": "LR-S2A-4187-501030",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "injection-pump",
+      "componentId": "LR-S2A-4187-516092",
+      "callout": "",
+      "explodeLift": 0
+    },
+    {
+      "instanceId": "fuel-filter",
+      "componentId": "LR-S2A-4187-517682",
+      "callout": "",
+      "explodeLift": 0
+    }
+  ]
+}
